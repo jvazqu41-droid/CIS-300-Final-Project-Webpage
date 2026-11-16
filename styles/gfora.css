@@ -65,8 +65,25 @@ footer p {
     margin: 10px auto;
 }
 
-.most-popular {
-    border: 5px dashed #a7d5cb;
+table {
+    border: 2px solid #a7d5cb;
+    border-collapse: collapse;
+    margin: 50px;
+}
+
+td,
+th {
+    padding: 0.5em;
+    border: 2px solid #a7d5cb;
+}
+
+td {
+    text-align: center;
+}
+
+td img {
+    width: 100px;
+    height: 100px;
 }
 
 #homehero {
@@ -86,8 +103,8 @@ footer p {
 #most-popular {
     display: grid;
     grid-template-areas:
-        "h2 h2 h2"
-        "img img img";
+        "h2 h2"
+        "img img";
     justify-content: space-evenly;
     gap: 40px;
     grid-row-start: auto;
@@ -96,18 +113,29 @@ footer p {
 #most-popular img {
     width: 250px;
     height: 250px;
+    border: 5px dashed #a7d5cb;
 }
 
 #mission {
     text-align: center;
 }
 
-#recipe-landing {
+#selection-layout {
     display: grid;
     grid-template-areas:
         "h2 h2 h2"
         "img img img";
     justify-content: space-evenly;
-    gap: 40px;
+    gap: 10px;
     grid-row-start: auto;
+}
+
+#selection-layout img {
+    width: 250px;
+    height: 250px;
+}
+
+#selection-layout h2 {
+    border: 10px double #a7d5cb;
+    border-radius: 10px;
 }
