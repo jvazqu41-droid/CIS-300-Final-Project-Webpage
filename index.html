@@ -4,8 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Gfora - a site containing my personal recommendations, discovered since I found out had a gluten allergy. Enjoy recipe and retail-good recommendations!">
     <link href="styles/gfora.css" rel="stylesheet">
-    <title>Gfora | Home Page</title>
+    <title>Gfora | Home</title>
 </head>
 
 <body>
@@ -26,13 +28,12 @@
         <div id="most-popular">
             <h2>Most Popular: Recipes</h2>
             <h2>Most Popular: Retail-Goods</h2>
-            <a href="recipes.html"><img src="images/BlueberryCheesecake.png"
+            <a href="blueberry-cheesecake.html"><img src="images/BlueberryCheesecake.png"
                     alt="blueberry topped gluten free cheesecake seen from a top down view"></a>
-            <img src="images/placeholder.png" alt="placeholder for most popular" class="most-popular">
+            <img src="images/canyon-bread.png" alt="Image of Gluten Free Canyon Bread Branded Bread Loaf"
+                class="retail-image">
         </div>
-        <h2 id="mission">Mission Statement</h2>
-        <p></p>
-        <form action="scripts/placeholder.js" method="post">
+        <form action="#" method="post">
             <h3>Sign up to receive all updates!</h3>
             <label for="username">Username:</label>
             <input type="text" name="username" id="username">
@@ -47,10 +48,8 @@
             <h3>What updates would you like to receive?</h3>
             <div id="checkbox">
                 <label for="recipes">Recipes</label>
-                <label for="establishments">Establishments</label>
                 <label for="retail-goods">Retail-Goods</label>
                 <input type="checkbox" name="subscribe" id="recipes">
-                <input type="checkbox" name="subscribe" id="establishments">
                 <input type="checkbox" name="subscribe" id="retail-goods">
             </div>
             <input type="submit">

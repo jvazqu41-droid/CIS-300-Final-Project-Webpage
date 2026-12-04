@@ -8,6 +8,16 @@ body {
 
     background: #0b1412;
     color: #e1eeeb;
+    margin: 0;
+    width: 100%;
+    min-height: 100vh;
+}
+
+main {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
 }
 
 header {
@@ -25,6 +35,15 @@ h2 {
 
 a {
     text-decoration: none;
+    transition: color 3s ease;
+}
+
+a:visited {
+    color: #a7d5cb;
+}
+
+a:hover {
+    color: blueviolet;
 }
 
 nav {
@@ -86,10 +105,15 @@ td img {
     height: 100px;
 }
 
+p {
+    line-height: 2;
+}
+
 #homehero {
     height: 500px;
     background-image: url(../images/hero_bread.jpg);
     background-size: 100% 100%;
+    opacity: 0.6;
 }
 
 #checkbox {
@@ -113,11 +137,7 @@ td img {
 #most-popular img {
     width: 250px;
     height: 250px;
-    border: 5px dashed #a7d5cb;
-}
-
-#mission {
-    text-align: center;
+    border: 5px groove #a7d5cb;
 }
 
 #selection-layout {
@@ -138,4 +158,195 @@ td img {
 #selection-layout h2 {
     border: 10px double #a7d5cb;
     border-radius: 10px;
+}
+
+.recipe-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    grid-template-areas:
+        "title title"
+        "image ingredients";
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.recipe-header h1 {
+    grid-area: title;
+    text-align: center;
+}
+
+.recipe-header img {
+    grid-area: image;
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    justify-self: center;
+    align-self: center;
+    border: 15px groove #e1eeeb;
+}
+
+.ingredients-list-lemon {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "ingredient-title ingredient-title"
+        "lemon icing";
+    width: 100%;
+    max-width: 850px;
+    min-width: 0;
+}
+
+.ingredients-list-lemon h2 {
+    grid-area: ingredient-title;
+    text-align: center;
+}
+
+.lemon-dough {
+    grid-area: lemon;
+    min-width: 0;
+}
+
+.lemon-icing {
+    grid-area: icing;
+    min-width: 0;
+}
+
+.ingredients-list-lemon ul {
+    display: block;
+    padding-left: 15px;
+    margin-left: 0;
+    list-style-type: disc;
+    list-style-position: outside;
+    text-align: left;
+}
+
+
+.ingredients-list-lemon li {
+    display: list-item;
+    padding-left: 0;
+    margin-bottom: 5px;
+    list-style-type: disc;
+    text-align: left;
+}
+
+.ingredients-list-snicker {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "ingredient-title ingredient-title"
+        "dough sugar";
+    width: 100%;
+    max-width: 850px;
+    min-width: 0;
+}
+
+.ingredients-list-snicker h2 {
+    grid-area: ingredient-title;
+    text-align: center;
+}
+
+.snicker-dough {
+    grid-area: dough;
+    min-width: 0;
+}
+
+.cinnamon-sugar {
+    grid-area: sugar;
+    min-width: 0;
+}
+
+.ingredients-list-snicker ul {
+    display: block;
+    padding-left: 15px;
+    margin-left: 0;
+    list-style-type: disc;
+    list-style-position: outside;
+    text-align: left;
+}
+
+
+.ingredients-list-snicker li {
+    display: list-item;
+    padding-left: 0;
+    margin-bottom: 5px;
+    list-style-type: disc;
+    text-align: left;
+}
+
+.ingredients-list-cheese {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-areas: "ingredient-title ingredient-title ingredient-title"
+        "crust cheese blueberry";
+    gap: 15px;
+    max-width: 850px;
+    justify-self: start;
+    width: 100%;
+}
+
+.ingredients-list-cheese ul {
+    display: block;
+    padding-left: 15px;
+    margin-left: 0;
+    list-style-type: disc;
+    list-style-position: outside;
+    text-align: left;
+}
+
+
+.ingredients-list-cheese li {
+    display: list-item;
+    padding-left: 0;
+    margin-bottom: 5px;
+    list-style-type: disc;
+    text-align: left;
+}
+
+
+.crust {
+    grid-area: crust;
+}
+
+.cheese {
+    grid-area: cheese;
+}
+
+.blueberry {
+    grid-area: blueberry;
+}
+
+.recipe-instructions,
+.recipe-video {
+    width: 100%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.recipe-instructions h2,
+.recipe-video h2 {
+    text-align: center;
+}
+
+.recipe-instructions p {
+    text-align: center;
+    font-size: 100%;
+}
+
+.comments {
+    border: 10px groove #a7d5cb;
+}
+
+.comments h2 {
+    text-align: center;
+}
+
+.comments p {
+    text-align: center;
+}
+
+.recipe-video video {
+    display: block;
+    margin: auto;
 }
